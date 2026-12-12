@@ -17,6 +17,8 @@
 
 **Разработчикам**　Откройте [карту исходников](https://github.com/A-N-T-H-O-L-O-G-Y-Team/anthology-modding/blob/main/docs/development.md). В ней есть путь от кнопки установки архива до профиля MO2 и от скрипта игры до привязок C++.
 
+**Скачать**　[Набор модмейкера и профайлер](https://github.com/A-N-T-H-O-L-O-G-Y-Team/anthology-modding/releases/tag/tools-2026.12.12)　·　[Движок с SDK и Optick](https://github.com/A-N-T-H-O-L-O-G-Y-Team/anthology-engine/releases/tag/sources-2026.12.12)　·　[Справочник Lua](https://github.com/A-N-T-H-O-L-O-G-Y-Team/anthology-modding/tree/main/reference)
+
 ### Проекты
 
 | Проект | Что внутри | Технологии |
